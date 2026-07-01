@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR6c0191/X/v1
+canonical_location: https://kanripo.org/bkk/KR6c0191/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 般若心經易解
+  identifiers:
+    krp: KR6c0191
+    cbeta: X26n0572
+    cbeta_old_id: X26n0572
+    authorityid: CA0000214
+    json_key: X0572
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X26/X26n0572.xml
+    old_id: X26n0572
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6c0191_000-X.yaml, hash: 'sha256:d7a1e178692c3ef84b03356b2d623b52f40d7b97db49414090781f9d461a0d7c'}
+  - {seq: 1, filename: KR6c0191_001-X.yaml, hash: 'sha256:fb8aff236bf6757a52f02e3f74ad10886122ccf704a5664860d49401a26ef2d5'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6c0191_000-X.markers.yaml, hash: 'sha256:481ed90641ac0f09cc372c22b740f6466529df28732485b38d0afd180a330f6e'}
+  - {seq: 1, role: markers, filename: assets/KR6c0191_001-X.markers.yaml, hash: 'sha256:dc07dcb578415959faa77b5f67d20b76799e0a50625668f386031c4786b82ef0'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6c0191_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 般若心經易解
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0191_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 2284
+  label: 般若心經易解
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0191_X_001-mulu-1
+    span:
+    - body
+    - 2193
+    - 2193
+  label: 往生淨土神呪
+  type: mulu
+  level: 1
+hash: sha256:ef62477c49440e117679c1a0f651796245abd15397072349b0f99d705cdf33bc
