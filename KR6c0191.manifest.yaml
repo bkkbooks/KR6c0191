@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6c0191/v1
 canonical_location: https://kanripo.org/bkk/KR6c0191/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 般若心經易解
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6c0191_000.yaml, hash: 'sha256:d7a1e178692c3ef84b03356b2d623b52f40d7b97db49414090781f9d461a0d7c'}
-  - {seq: 1, filename: KR6c0191_001.yaml, hash: 'sha256:fb8aff236bf6757a52f02e3f74ad10886122ccf704a5664860d49401a26ef2d5'}
+  - {seq: 1, filename: KR6c0191_001.yaml, hash: 'sha256:860c97ad609a2bbf1e1bc7783b09f40dd0f6e2b021759e75a832fc41c2c3a15a'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6c0191_000.markers.yaml, hash: 'sha256:cddb3de0d7502324a938ad480fdb69bc13349cd32f369f690c3a6b84b8b07552'}
-  - {seq: 1, role: markers, filename: assets/KR6c0191_001.markers.yaml, hash: 'sha256:d1f18a4bdc7fbbf642908412ac9bb4a53dbcca4578fc4692945bde5fb4a97140'}
+  - {seq: 1, role: markers, filename: assets/KR6c0191_001.markers.yaml, hash: 'sha256:afc6697d6c319e72b4f3b7e05fb341ec9ef030b72b8fe3031032931e6d3a83e7'}
 table_of_contents:
 - ref:
     seq: 0
@@ -57,4 +57,7 @@ table_of_contents:
   label: 往生淨土神呪
   type: mulu
   level: 1
-hash: sha256:f78fd720846a26cded012c07f130bf126803a49c4bc0e0c84523d9e00a550968
+hash: sha256:cf79f989752c03e090864e3a1d9fc5497760cddc788ae449368560a6ec31d577
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
